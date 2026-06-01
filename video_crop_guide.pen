@@ -1,0 +1,1241 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "L9koWc",
+      "x": 0,
+      "y": 0,
+      "name": "① Master Overlay (16:9 → All Crops)",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#BDBDBD",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "BG8Ey",
+          "x": 0,
+          "y": 0,
+          "name": "source-bg",
+          "fill": "#00000000",
+          "width": 1920,
+          "height": 1080,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#666666"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "Cy3gI",
+          "x": 0,
+          "y": 539,
+          "name": "center-h",
+          "fill": "#FFFFFF",
+          "width": 1920,
+          "height": 2
+        },
+        {
+          "type": "rectangle",
+          "id": "WCF1I",
+          "x": 959,
+          "y": 0,
+          "name": "center-v",
+          "fill": "#FFFFFF",
+          "width": 2,
+          "height": 1080
+        },
+        {
+          "type": "rectangle",
+          "id": "bkfHv",
+          "x": 0,
+          "y": 138,
+          "name": "crop-2.39:1",
+          "fill": "#00000000",
+          "width": 1920,
+          "height": 803,
+          "stroke": {
+            "align": "inside",
+            "thickness": 4,
+            "fill": "#E8B547"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "M1BEqw",
+          "x": 656,
+          "y": 0,
+          "name": "crop-9:16",
+          "fill": "#00000000",
+          "width": 608,
+          "height": 1080,
+          "stroke": {
+            "align": "inside",
+            "thickness": 4,
+            "fill": "#FF3B5C"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "P8KX6O",
+          "x": 420,
+          "y": 0,
+          "name": "crop-1:1",
+          "fill": "#00000000",
+          "width": 1080,
+          "height": 1080,
+          "stroke": {
+            "align": "inside",
+            "thickness": 4,
+            "fill": "#9B59B6"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "z71lK0",
+          "x": 528,
+          "y": 0,
+          "name": "crop-4:5",
+          "fill": "#00000000",
+          "width": 864,
+          "height": 1080,
+          "stroke": {
+            "align": "inside",
+            "thickness": 4,
+            "fill": "#E91E63"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "FAbdH",
+          "x": 0,
+          "y": 38,
+          "name": "crop-1.91:1",
+          "fill": "#00000000",
+          "width": 1920,
+          "height": 1005,
+          "stroke": {
+            "align": "inside",
+            "thickness": 4,
+            "fill": "#3897F0"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "R4FJx",
+          "x": 12,
+          "y": 150,
+          "name": "label-2.39:1",
+          "fill": "#E8B547",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "WHWl8",
+              "name": "label-text",
+              "fill": "#FFFFFF",
+              "content": "Cinemascope  2.39:1",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FDsbM",
+          "x": 668,
+          "y": 12,
+          "name": "label-9:16",
+          "fill": "#FF3B5C",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "r2zkae",
+              "name": "label-text",
+              "fill": "#FFFFFF",
+              "content": "TikTok / Reels / Shorts  9:16",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KesFS",
+          "x": 540,
+          "y": 92,
+          "name": "label-4:5",
+          "fill": "#E91E63",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "AC1kg",
+              "name": "label-text",
+              "fill": "#FFFFFF",
+              "content": "Instagram  4:5",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G0QJC",
+          "x": 12,
+          "y": 50,
+          "name": "label-1.91:1",
+          "fill": "#3897F0",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "SPeZL",
+              "name": "label-text",
+              "fill": "#FFFFFF",
+              "content": "Instagram  1.91:1",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cVbEo",
+          "x": 432,
+          "y": 52,
+          "name": "label-1:1",
+          "fill": "#9B59B6",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "m2g8l5",
+              "name": "label-text",
+              "fill": "#FFFFFF",
+              "content": "Instagram  1:1",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "M0535l",
+      "x": 1960,
+      "y": 0,
+      "name": "Legend / 凡例",
+      "width": 360,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "vertical",
+      "gap": 14,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "iCeVb",
+          "name": "Legend Title",
+          "fill": "#222222",
+          "content": "Legend / 凡例",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 18,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "azAOv",
+          "name": "Legend Subtitle",
+          "fill": "#888888",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Source: 1920×1080 (16:9) · center-anchored",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "R9y2qg",
+          "name": "row-Cinemascope",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "F6XNx7",
+              "name": "swatch",
+              "width": 40,
+              "height": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "VHh2t",
+                  "name": "aspect",
+                  "fill": "#00000000",
+                  "width": 36,
+                  "height": 15,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "#E8B547"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pNjTb",
+              "name": "info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "r1BH8F",
+                  "name": "name",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Cinemascope  (2.39:1)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Q88BkW",
+                  "name": "dim",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "1920×803px  ·  残存 74.4%",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "v6dT4P",
+                  "name": "plat",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "劇場 / Netflix / Apple TV+ などのシネマフォーマット",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RmOwz",
+          "name": "row-TikTok-Reels-Shorts",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "v2M1z",
+              "name": "swatch",
+              "width": 40,
+              "height": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "K1s31",
+                  "name": "aspect",
+                  "fill": "#00000000",
+                  "width": 11,
+                  "height": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "#FF3B5C"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zFRBq",
+              "name": "info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "XOev0",
+                  "name": "name",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "縦動画  (9:16)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Vbc1q",
+                  "name": "dim",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "608×1080px  ·  残存 31.7%",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "y7EZh",
+                  "name": "plat",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "TikTok / Instagram Reels・Stories / YouTube Shorts / Facebook Reels",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "A8mq5",
+          "name": "row-Instagram-1:1",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZvjJg",
+              "name": "swatch",
+              "width": 40,
+              "height": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "EsCA0",
+                  "name": "aspect",
+                  "fill": "#00000000",
+                  "width": 20,
+                  "height": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "#9B59B6"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g9eGw",
+              "name": "info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "z04vzU",
+                  "name": "name",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram 正方形  (1:1)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "xyymk",
+                  "name": "dim",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "1080×1080px  ·  残存 56.2%",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "iUMVs",
+                  "name": "plat",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram フィード / X (Twitter) / Facebook",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MCNhU",
+          "name": "row-Instagram-4:5",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "JaGX6",
+              "name": "swatch",
+              "width": 40,
+              "height": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "Mcmrb",
+                  "name": "aspect",
+                  "fill": "#00000000",
+                  "width": 16,
+                  "height": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "#E91E63"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c85kC7",
+              "name": "info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Tu7HV",
+                  "name": "name",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram 縦長  (4:5)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "iFMnq",
+                  "name": "dim",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "864×1080px  ·  残存 45%",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rTkHJ",
+                  "name": "plat",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram フィード (最大表示サイズ)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "y0rkJW",
+          "name": "row-Instagram-1.91:1",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "h5SUM",
+              "name": "swatch",
+              "width": 40,
+              "height": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "CrUvo",
+                  "name": "aspect",
+                  "fill": "#00000000",
+                  "width": 36,
+                  "height": 19,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "#3897F0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "a0Ye3R",
+              "name": "info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RFI3n",
+                  "name": "name",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram 横長  (1.91:1)",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "UqXvX",
+                  "name": "dim",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "1920×1005px  ·  残存 93.1%",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rfWBi",
+                  "name": "plat",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Instagram (横長/リンクプレビュー) / Facebook / X リンクカード",
+                  "fontFamily": "Noto Sans JP",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "ysZjv",
+          "name": "note",
+          "fill": "#888888",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "※ 全クロップは中央寄せ前提。実書き出し時はクリエイティブ判断で位置調整可。",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 10,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XAi83",
+      "x": 0,
+      "y": 1140,
+      "name": "② Cinemascope (2.39:1)",
+      "clip": true,
+      "width": 480,
+      "height": 430,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "VuqeW",
+          "x": 0,
+          "y": 0,
+          "name": "src-faded",
+          "fill": "#F5F5F5",
+          "width": 480,
+          "height": 270,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#BBBBBB"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "aDwf8",
+          "x": 0,
+          "y": 35,
+          "name": "crop-area",
+          "fill": "#E8B54733",
+          "width": 480,
+          "height": 201,
+          "stroke": {
+            "align": "inside",
+            "thickness": 3,
+            "fill": "#E8B547"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "hdc52",
+          "x": 14,
+          "y": 284,
+          "name": "labels",
+          "width": 452,
+          "layout": "vertical",
+          "gap": 4,
+          "children": [
+            {
+              "type": "text",
+              "id": "zsx10",
+              "name": "title",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Cinemascope  (2.39:1)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "D3T7Ek",
+              "name": "spec",
+              "fill": "#444444",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "1920×803px  ·  残存 74.4%",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "RbGG0",
+              "name": "cut",
+              "fill": "#777777",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "上下を各 138.5px カット",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "qQUsD",
+              "name": "plat",
+              "fill": "#888888",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "劇場 / Netflix / Apple TV+",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "vi7kJ",
+      "x": 500,
+      "y": 1140,
+      "name": "② TikTok / Instagram Reels / YouTube Shorts (9:16)",
+      "clip": true,
+      "width": 480,
+      "height": 430,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "lWqvY",
+          "x": 0,
+          "y": 0,
+          "name": "src-faded",
+          "fill": "#F5F5F5",
+          "width": 480,
+          "height": 270,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#BBBBBB"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "v04DS4",
+          "x": 164,
+          "y": 0,
+          "name": "crop-area",
+          "fill": "#FF3B5C33",
+          "width": 152,
+          "height": 270,
+          "stroke": {
+            "align": "inside",
+            "thickness": 3,
+            "fill": "#FF3B5C"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "B4Hvg",
+          "x": 14,
+          "y": 284,
+          "name": "labels",
+          "width": 452,
+          "layout": "vertical",
+          "gap": 4,
+          "children": [
+            {
+              "type": "text",
+              "id": "u1oLfV",
+              "name": "title",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "縦動画  (9:16)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "kRFDl",
+              "name": "spec",
+              "fill": "#444444",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "608×1080px  ·  残存 31.7%",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "KEdmB",
+              "name": "cut",
+              "fill": "#777777",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "左右を各 656px カット",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "TmFig",
+              "name": "plat",
+              "fill": "#888888",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "TikTok / Instagram Reels / YouTube Shorts / Facebook Reels",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YNuVb",
+      "x": 1000,
+      "y": 1140,
+      "name": "② Instagram 正方形 (1:1)",
+      "clip": true,
+      "width": 480,
+      "height": 430,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "pf0A3",
+          "x": 0,
+          "y": 0,
+          "name": "src-faded",
+          "fill": "#F5F5F5",
+          "width": 480,
+          "height": 270,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#BBBBBB"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "A7A0tv",
+          "x": 105,
+          "y": 0,
+          "name": "crop-area",
+          "fill": "#9B59B633",
+          "width": 270,
+          "height": 270,
+          "stroke": {
+            "align": "inside",
+            "thickness": 3,
+            "fill": "#9B59B6"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "M9br28",
+          "x": 14,
+          "y": 284,
+          "name": "labels",
+          "width": 452,
+          "layout": "vertical",
+          "gap": 4,
+          "children": [
+            {
+              "type": "text",
+              "id": "R0YMOm",
+              "name": "title",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram 正方形  (1:1)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "K2X2i",
+              "name": "spec",
+              "fill": "#444444",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "1080×1080px  ·  残存 56.2%",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "CQwS6",
+              "name": "cut",
+              "fill": "#777777",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "左右を各 420px カット",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "bu27T",
+              "name": "plat",
+              "fill": "#888888",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram フィード / X / Facebook",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "k5ruHJ",
+      "x": 1500,
+      "y": 1140,
+      "name": "② Instagram 縦長 (4:5)",
+      "clip": true,
+      "width": 480,
+      "height": 430,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "DUxzS",
+          "x": 0,
+          "y": 0,
+          "name": "src-faded",
+          "fill": "#F5F5F5",
+          "width": 480,
+          "height": 270,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#BBBBBB"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "A9AIJK",
+          "x": 132,
+          "y": 0,
+          "name": "crop-area",
+          "fill": "#E91E6333",
+          "width": 216,
+          "height": 270,
+          "stroke": {
+            "align": "inside",
+            "thickness": 3,
+            "fill": "#E91E63"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "VSeiQ",
+          "x": 14,
+          "y": 284,
+          "name": "labels",
+          "width": 452,
+          "layout": "vertical",
+          "gap": 4,
+          "children": [
+            {
+              "type": "text",
+              "id": "Pj0Ms",
+              "name": "title",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram 縦長  (4:5)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "oF5sb",
+              "name": "spec",
+              "fill": "#444444",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "864×1080px  ·  残存 45%",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "aSkOO",
+              "name": "cut",
+              "fill": "#777777",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "左右を各 528px カット",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "nRBYk",
+              "name": "plat",
+              "fill": "#888888",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram フィード (最大表示)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "fJUpc",
+      "x": 2000,
+      "y": 1140,
+      "name": "② Instagram 横長 (1.91:1)",
+      "clip": true,
+      "width": 480,
+      "height": 430,
+      "fill": "#FFFFFF",
+      "cornerRadius": 6,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#CCCCCC"
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "YqMAp",
+          "x": 0,
+          "y": 0,
+          "name": "src-faded",
+          "fill": "#F5F5F5",
+          "width": 480,
+          "height": 270,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#BBBBBB"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "O7x4i",
+          "x": 0,
+          "y": 10,
+          "name": "crop-area",
+          "fill": "#3897F033",
+          "width": 480,
+          "height": 251,
+          "stroke": {
+            "align": "inside",
+            "thickness": 3,
+            "fill": "#3897F0"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "N4UzI",
+          "x": 14,
+          "y": 284,
+          "name": "labels",
+          "width": 452,
+          "layout": "vertical",
+          "gap": 4,
+          "children": [
+            {
+              "type": "text",
+              "id": "pSRPN",
+              "name": "title",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram 横長  (1.91:1)",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "MbPZM",
+              "name": "spec",
+              "fill": "#444444",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "1920×1005px  ·  残存 93.1%",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "ODlXl",
+              "name": "cut",
+              "fill": "#777777",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "上下を各 37.5px カット",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "vAcDE",
+              "name": "plat",
+              "fill": "#888888",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Instagram / Facebook / X リンクカード",
+              "fontFamily": "Noto Sans JP",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
